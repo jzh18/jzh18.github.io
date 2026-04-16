@@ -1,0 +1,14 @@
+baseURL = "https://jzh18.github.io/"
+languageCode = "en-us"
+title = "Huaifeng Zhang"
+
+[params]
+  tagline = "Researcher and engineer. I build things and explore ideas."
+  github = "https://github.com/jzh18"
+
+[taxonomies]
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true

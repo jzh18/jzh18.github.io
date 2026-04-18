@@ -2,20 +2,8 @@
 title: "Huaifeng Zhang"
 ---
 
-I'm a researcher and engineer. I build things and explore ideas.
+Dr. Huaifeng Zhang is a researcher at the Ethereum Foundation. His research focuses on improving the efficiency, robustness, and security of modern software and ML systems through program analysis, debloating, and AI-assisted auditing.
 
-- **Project Alpha** -- A major project or role you want to highlight
-  - Detail about this work with a [link to something](https://example.com)
-  - Another detail about contributions or outcomes
+He is the creator of several open-source tools, including [BLAFS](https://github.com/negativa-ai/BLAFS), [MMLB](https://github.com/negativa-ai/MMLB), [rtrace](https://github.com/negativa-ai/rtrace) and [negativa-ml](https://github.com/negativa-ai/negativa-ml).
 
-- **Project Beta** -- Another initiative or area of work
-  - What was accomplished or built
-  - Impact or recognition received
-
-- **Earlier Work** -- A previous role, company, or project
-  - Supporting detail about what you did
-  - Results or lessons learned
-
-- Started programming because of a curiosity about how things work
-
-Find me on [GitHub](https://github.com/jzh18).
+Prior to academia, he worked at ByteDance and Google.
